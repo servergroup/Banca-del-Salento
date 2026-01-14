@@ -8,7 +8,8 @@ $this->title="Deposito";
 
 
 ?>
-
+<!-- Ho utilizzato html puro in quanto,aendo bisogno di un'id che va a guardare verso un'altro record esiste e il model non avente la classe
+ importo, ho pensato che tale sviluppo avrebbe semplificato le cose !-->
 <h1><?= Html::encode($this->title) ?></h1>
 <form method="post" action="index.php?r=operation/create-deposito">
     <input type="hidden" name="_csrf" value="<?= Yii::$app->request->csrfToken ?>">
